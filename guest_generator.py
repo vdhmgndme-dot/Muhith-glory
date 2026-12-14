@@ -626,10 +626,10 @@ def _encode_f14(s: str) -> bytes:
     return bytes(ord(c) ^ KEYSTREAM[i % 32] for i, c in enumerate(s))
 
 
-def _make_name(custom_prefix: str = "MIT") -> str:
+def _make_name(custom_prefix: str = "REX") -> str:
     allowed = set(string.ascii_letters + string.digits + "_-" + SUPER_ALL)
     clean = "".join(ch for ch in str(custom_prefix or "").strip() if ch in allowed)
-    stem = clean[:6].upper() if clean else "MIT"
+    stem = clean[:6].upper() if clean else "REX"
     d = "".join(random.choice(string.digits) for _ in range(6))
     sup = "".join(_SUP_MAP[c] for c in d[:4])
     if random.random() < 0.35:
@@ -910,7 +910,7 @@ def _race_oauth_with_proxies(api_base: str, reg: str, appv: str):
 
 
 # ==================== HYPER-SPEED ACCOUNT PIPELINE ====================
-def create_one_fast(region="BD", custom_prefix="MIT", custom_bio="", vc=None):
+def create_one_fast(region="BD", custom_prefix="REX", custom_bio="", vc=None):
     reg = str(region or "BD").upper()
     lang_reg = LANG_MAP.get(reg, "bn")
     aliases = ALIASES.get(reg, [reg])
@@ -1112,7 +1112,7 @@ def main():
     # Fixed Default Configurations (Auto-run without prompts)
     region = "BD"
     reg_low = region.lower()
-    custom_name = "MIT"
+    custom_name = "REX"
     custom_bio = ""
     count = 4
 
