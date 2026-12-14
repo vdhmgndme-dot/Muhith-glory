@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080604">
-<title>REX SHADMAN — Royal Dashboard</title>
+<title>MGS GLORY — Command Dashboard</title>
 <link rel="icon" href="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -556,6 +556,18 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
   .tab-page.active { animation:none !important; }
 }
 
+
+
+/* MGS GLORY visual system — presentation only; dashboard handlers remain unchanged */
+:root{--bg:#070a14;--card:#101b35;--card2:#091126;--line:rgba(122,146,201,.22);--line2:rgba(111,231,255,.48);--gold:#6fe7ff;--gold2:#d9faff;--amber:#9b8cff;--green:#71f0d0;--cyan:#8bd8ff;--red:#ff7188;--text:#eef6ff;--dim:#a9bad6;--muted:#6e83a8}
+html,body{background:radial-gradient(circle at 50% 0%,rgba(111,231,255,.12),transparent 40%),radial-gradient(circle at 95% 85%,rgba(155,140,255,.16),transparent 38%),#070a14!important;color:var(--text)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(111,231,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(111,231,255,.05) 1px,transparent 1px);background-size:42px 42px;z-index:-1}
+.topbar{background:rgba(8,14,30,.82)!important;border-color:var(--line2)!important;box-shadow:0 18px 45px rgba(0,0,0,.36),0 0 35px rgba(111,231,255,.06)!important;backdrop-filter:blur(18px)}
+.tb-logo{border-color:var(--gold)!important;box-shadow:0 0 22px rgba(111,231,255,.25)!important}.tb-name,.card-title,.bb-title,.ch-title{color:var(--gold2)!important}.tb-tag,.bb-sub,.ch-subid,.gc-meta,.tx-time{color:var(--muted)!important}.cred-pill{background:rgba(111,231,255,.1)!important;border-color:var(--line2)!important;color:var(--gold)!important}.avatar-btn{background:linear-gradient(135deg,rgba(111,231,255,.2),rgba(155,140,255,.2))!important;border-color:var(--line2)!important;color:var(--gold2)!important}
+.card,.clan-hero,.clan-map-wrap,.buy-banner{background:linear-gradient(145deg,rgba(17,29,56,.86),rgba(8,14,30,.92))!important;border-color:var(--line)!important;box-shadow:0 18px 42px rgba(0,0,0,.28)!important}.card:hover,.buy-banner:hover{border-color:var(--line2)!important}.bb-ic,.card-ic{background:rgba(111,231,255,.12)!important;color:var(--gold)!important}.bb-tg-tag{background:rgba(111,231,255,.1)!important;border-color:var(--line2)!important;color:var(--gold2)!important}
+.launch-steps,.cost-line,.field input,.field select,.am-item{background:rgba(4,8,20,.72)!important;border-color:var(--line)!important}.launch-step.current{color:var(--gold2)!important}.launch-step.current span{background:var(--gold)!important;color:#07101d!important;border-color:var(--gold)!important}.field input:focus,.field select:focus{border-color:var(--gold)!important;box-shadow:0 0 0 3px rgba(111,231,255,.1)!important}.launch-btn{background:linear-gradient(110deg,var(--gold),var(--amber))!important;border-color:transparent!important;color:#07101d!important;box-shadow:0 12px 28px rgba(111,231,255,.18)!important}.launch-btn.insufficient,.launch-btn:disabled{background:rgba(17,29,56,.75)!important;color:var(--muted)!important;border-color:var(--line)!important}
+.nav-btn{background:rgba(8,14,30,.9)!important;border-color:var(--line)!important;color:var(--muted)!important}.nav-btn.active,.nav-btn:hover{background:rgba(111,231,255,.13)!important;border-color:var(--line2)!important;color:var(--gold2)!important}.gc-live-strip,.gc-live-log{background:rgba(111,231,255,.08)!important;border-color:var(--line)!important}.gc-running,.ch-big-glory,.gc-stat .v{color:var(--gold)!important}.btn-act{background:rgba(17,29,56,.78)!important;border-color:var(--line)!important;color:var(--dim)!important}.btn-act:hover{border-color:var(--gold)!important;color:var(--gold2)!important}.btn-delete{color:#ff9eaa!important}.modal-bg,.notice-modal-bg{background:rgba(2,5,14,.78)!important;backdrop-filter:blur(8px)}.modal,.notice-modal,.launch-modal{background:linear-gradient(145deg,#111e3a,#080e21)!important;border-color:var(--line2)!important}
+
 </style>
 </head>
 <body>
@@ -563,10 +575,10 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
 
 <header class="topbar">
   <a class="tb-brand" href="/dashboard">
-    <div class="tb-logo"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="REX SHADMAN"></div>
+    <div class="tb-logo"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="MGS GLORY"></div>
     <div>
-      <div class="tb-name">REX SHADMAN</div>
-      <div class="tb-tag">Royal Squad Hub</div>
+      <div class="tb-name">MGS GLORY</div>
+      <div class="tb-tag">POWERED BY MUHITH</div>
     </div>
   </a>
 
@@ -648,7 +660,7 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
 
       <div class="notice">
         <i class="fa-solid fa-crown"></i>
-        <div>REX SHADMAN Engine Active • <b>12 Free Credits on New Account • 1 Device = 1 Account.</b></div>
+        <div>MGS GLORY Engine Active • <b>12 Free Credits on New Account • 1 Device = 1 Account.</b></div>
       </div>
 
       <button class="launch-btn" id="launch-btn" onclick="launchGroup()">
@@ -685,7 +697,7 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
       <div class="card-head"><div class="card-ic"><i class="fa-solid fa-ticket"></i></div><div class="card-title">Redeem Royal Coupon</div></div>
       <div class="field" style="margin-bottom:12px">
         <label>Coupon Code</label>
-        <input id="coupon-input" type="text" placeholder="REX-XXXXXXXX" style="text-transform:uppercase">
+        <input id="coupon-input" type="text" placeholder="MGS-XXXXXXXX" style="text-transform:uppercase">
       </div>
       <button class="launch-btn" onclick="redeemCoupon()"><i class="fa-solid fa-check"></i> Redeem Code</button>
       <div id="redeem-msg" class="msg"></div>
@@ -706,7 +718,7 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
       <div class="card-head"><div class="card-ic"><i class="fa-solid fa-user"></i></div><div class="card-title">Account Summary</div></div>
       <div class="tx-row">
         <div class="tx-ic in"><i class="fa-solid fa-user"></i></div>
-        <div class="tx-info"><div class="tx-title" id="acc-username">username</div><div class="tx-time">REX SHADMAN Member · Account Overview</div></div>
+        <div class="tx-info"><div class="tx-title" id="acc-username">username</div><div class="tx-time">MGS GLORY Member · Account Overview</div></div>
       </div>
       <div class="tx-row">
         <div class="tx-ic out"><i class="fa-solid fa-coins"></i></div>
@@ -752,7 +764,7 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
   <div class="notice-modal">
     <button class="notice-x" onclick="closeNotice()"><i class="fa-solid fa-xmark"></i></button>
     <div class="notice-check"><i class="fa-solid fa-crown"></i></div>
-    <div class="notice-title" id="notice-title">REX SHADMAN Announcement</div>
+    <div class="notice-title" id="notice-title">MGS GLORY Announcement</div>
     <div class="notice-msg" id="notice-msg"></div>
     <button class="notice-btn" onclick="closeNotice()">Got It</button>
   </div>
@@ -778,7 +790,7 @@ body { min-height:100vh; min-height:100dvh; touch-action:pan-y; }
       <div class="lm-hl">
         <div class="lm-ic"><i class="fa-solid fa-bolt"></i></div>
         <div>
-          <div class="lm-ey">REX SHADMAN ENGINE</div>
+          <div class="lm-ey">MGS GLORY ENGINE</div>
           <div class="lm-tt">Launching your squad</div>
         </div>
       </div>
@@ -1101,7 +1113,7 @@ function renderClanBundleParts(cid, clanTeams, accs, logs, statsData){
   const clanName = cInfo.clan_name || first.clan_name || ("Guild " + cid);
   const region = String(cInfo.region || first.region || "BD").toUpperCase();
   const lv = Number(cInfo.level || 1);
-  const slogan = cInfo.slogan || "REX SHADMAN Automated Glory Squad";
+  const slogan = cInfo.slogan || "MGS GLORY Automated Glory Squad";
   const membersNum = Number(cInfo.member_count || 0);
   const capacity = Number(cInfo.capacity || 55);
   const captainUid = cInfo.captain_uid ? String(cInfo.captain_uid) : "—";
@@ -1138,9 +1150,9 @@ function renderClanBundleParts(cid, clanTeams, accs, logs, statsData){
 
   const hero = `
     <div class="clan-hero">
-      <div class="ch-pill"><i class="fa-solid fa-crown"></i>${activeMatchesSum > 0 ? `${activeMatchesSum} LIVE MATCHES` : "REX ROYAL SQUAD"}</div>
+      <div class="ch-pill"><i class="fa-solid fa-crown"></i>${activeMatchesSum > 0 ? `${activeMatchesSum} LIVE MATCHES` : "MGS GLORY SQUAD"}</div>
       <div class="ch-left">
-        <div class="ch-avatar"><img src="${LOGO_SRC}" alt="REX"><span class="lv">LV.${lv}</span></div>
+        <div class="ch-avatar"><img src="${LOGO_SRC}" alt="MGS"><span class="lv">LV.${lv}</span></div>
         <div>
           <div class="ch-title">${esc(clanName)}</div>
           <div class="ch-slogan">"${esc(slogan)}"</div>
@@ -1163,7 +1175,7 @@ function renderClanBundleParts(cid, clanTeams, accs, logs, statsData){
 
   const map = `
     <div class="clan-map-wrap">
-      <div class="clan-map-head"><span>REX CLAN · SQUAD TELEMETRY MAP</span><span>${clanTeams.length} running · ${activeMatchesSum} active UDP</span></div>
+      <div class="clan-map-head"><span>MGS CLAN · SQUAD TELEMETRY MAP</span><span>${clanTeams.length} running · ${activeMatchesSum} active UDP</span></div>
       <div class="clan-map-grid">
         <div class="map-clan-box">
           <div class="ey">CLAN</div>
@@ -1365,14 +1377,14 @@ async function copySquadValue(btn){
 
 function downloadSquadInfo(){
   if(!currentSquadExport || !currentSquadExport.bots.length) return;
-  const lines = ["REX SHADMAN — SQUAD INFO", "Guild ID: " + currentSquadExport.clanId, "", ...currentSquadExport.bots.flatMap((b, i) => [
+  const lines = ["MGS GLORY — SQUAD INFO", "Guild ID: " + currentSquadExport.clanId, "", ...currentSquadExport.bots.flatMap((b, i) => [
     "BOT " + (i + 1), "Name: " + b.nickname, "Level: " + b.level, "Region: " + b.region,
     "Account ID: " + b.account_id, "UID: " + b.auth_uid, "Password: " + b.password, "JWT Token: " + b.token, ""
   ])];
   const blob = new Blob([lines.join("\r\n")], {type:"text/plain;charset=utf-8"});
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "REX-SHADMAN-Squad-" + currentSquadExport.clanId + ".txt";
+  a.download = "MGS-GLORY-Squad-" + currentSquadExport.clanId + ".txt";
   a.click();
 }
 function closeSquadModal(){ document.getElementById("squad-modal").classList.remove("active"); }

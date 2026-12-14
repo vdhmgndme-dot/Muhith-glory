@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080604">
-<title>REX SHADMAN — Master Admin Panel</title>
+<title>MGS GLORY — Admin Control Center</title>
 <link rel="icon" href="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -211,7 +211,7 @@ button,a{touch-action:manipulation}
   .row{align-items:flex-start}
 }
 
-/* REX ADMIN: force natural document scrolling on mobile browsers/webviews */
+/* MGS ADMIN: force natural document scrolling on mobile browsers/webviews */
 html, body {
   height: auto !important;
   min-height: 100% !important;
@@ -257,6 +257,14 @@ body { position: relative !important; }
   .scroll { max-height: none !important; overflow: visible !important; }
 }
 
+
+
+/* MGS GLORY visual system — presentation only; admin handlers remain unchanged */
+:root{--bg:#070a14;--card:#101b35;--line:rgba(122,146,201,.22);--line2:rgba(111,231,255,.48);--gold:#6fe7ff;--gold2:#d9faff;--amber:#9b8cff;--green:#71f0d0;--red:#ff7188;--cyan:#8bd8ff;--text:#eef6ff;--dim:#a9bad6;--muted:#6e83a8}
+html,body{background:radial-gradient(circle at 50% 0%,rgba(111,231,255,.12),transparent 42%),radial-gradient(circle at 95% 85%,rgba(155,140,255,.15),transparent 38%),#070a14!important;color:var(--text)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(111,231,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(111,231,255,.05) 1px,transparent 1px);background-size:42px 42px;z-index:-1}
+#login-screen{background:rgba(2,5,14,.86)!important;backdrop-filter:blur(16px)}.login-card,.topbar,.card,.stat-box{background:linear-gradient(145deg,rgba(17,29,56,.9),rgba(8,14,30,.94))!important;border-color:var(--line)!important;box-shadow:0 20px 48px rgba(0,0,0,.3)!important}.login-card{border-color:var(--line2)!important}.lg-ic,.tb-ic{border-color:var(--gold)!important;box-shadow:0 0 24px rgba(111,231,255,.25)!important}.lg-title,.tb-name,.intro-title,.card-title,.user-name{color:var(--gold2)!important}.lg-sub,.tb-sub,.intro-kicker,.user-meta,.empty{color:var(--muted)!important}.lg-field input,.admin-search,.field input,.field textarea{background:rgba(4,8,20,.72)!important;border-color:var(--line)!important;color:var(--text)!important}.lg-field input:focus,.admin-search:focus,.field input:focus,.field textarea:focus{border-color:var(--gold)!important;box-shadow:0 0 0 3px rgba(111,231,255,.1)!important}.lg-btn,.btn-gold{background:linear-gradient(110deg,var(--gold),var(--amber))!important;border-color:transparent!important;color:#07101d!important}.btn{background:rgba(17,29,56,.78)!important;border-color:var(--line)!important;color:var(--dim)!important}.btn:hover{border-color:var(--gold)!important;color:var(--gold2)!important}.btn-danger{color:#ff9eaa!important;border-color:rgba(255,113,136,.38)!important}.admin-nav{background:rgba(8,14,30,.8)!important;border-color:var(--line)!important}.admin-nav a{color:var(--muted)!important}.admin-nav a:hover,.admin-nav a.active{background:rgba(111,231,255,.13)!important;color:var(--gold2)!important;border-color:var(--line2)!important}.stat-box .val,.row-code,.user-cred{color:var(--gold)!important}.row{background:rgba(4,8,20,.62)!important;border-color:var(--line)!important}.row:hover{border-color:var(--line2)!important}.copy{background:rgba(17,29,56,.78)!important;border-color:var(--line)!important;color:var(--gold2)!important}.badge-ok{background:rgba(113,240,208,.12)!important;color:var(--green)!important;border-color:rgba(113,240,208,.35)!important}.toast{background:#111e3a!important;border-color:var(--line2)!important;color:var(--gold2)!important}
+
 </style>
 </head>
 <body>
@@ -265,8 +273,8 @@ body { position: relative !important; }
 <div id="login-screen">
     <div class="login-card">
         <div class="lg-head">
-            <div class="lg-ic"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="REX SHADMAN"></div>
-            <div><div class="lg-title">REX ADMIN</div><div class="lg-sub">Master Control Access</div></div>
+            <div class="lg-ic"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="MGS GLORY"></div>
+            <div><div class="lg-title">MGS ADMIN</div><div class="lg-sub">Master Control Access</div></div>
         </div>
         <form onsubmit="submitPw(event)">
             <div class="lg-field"><i class="fa-solid fa-lock"></i>
@@ -283,16 +291,16 @@ body { position: relative !important; }
 <div class="shell">
     <div class="topbar">
         <div class="tb-left">
-            <div class="tb-ic"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="REX SHADMAN"></div>
-            <div><div class="tb-name">REX SHADMAN ADMIN</div><div class="tb-sub">Master Royal Control Room</div></div>
+            <div class="tb-ic"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="MGS GLORY"></div>
+            <div><div class="tb-name">MGS GLORY ADMIN</div><div class="tb-sub">POWERED BY MUHITH · ADMIN CONTROL</div></div>
         </div>
         <button class="btn btn-danger" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Exit</button>
     </div>
 
     <div class="admin-intro">
         <div>
-            <div class="intro-kicker">REX SHADMAN • ADMINISTRATION</div>
-            <div class="intro-title">Royal Control Room</div>
+            <div class="intro-kicker">MGS GLORY • ADMINISTRATION</div>
+            <div class="intro-title">MGS GLORY CONTROL ROOM</div>
         </div>
         <div class="admin-tools">
             <input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…">

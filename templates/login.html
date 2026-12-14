@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080604">
-<title>REX SHADMAN — Login &amp; Register</title>
+<title>MGS GLORY — Login &amp; Register</title>
 <link rel="icon" href="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -224,6 +224,20 @@ button,a{touch-action:manipulation}
   .auth-box{margin:0 auto}
 }
 
+
+
+/* MGS GLORY visual system — presentation only; auth handlers remain unchanged */
+:root{--bg:#070a14;--panel:rgba(14,21,42,.86);--panel2:rgba(9,14,30,.92);--line:rgba(122,146,201,.22);--line2:rgba(111,231,255,.48);--gold:#6fe7ff;--gold2:#d9faff;--amber:#9b8cff;--text:#eef6ff;--dim:#a9bad6;--muted:#6e83a8;--cyan:#71f0d0}
+html,body{background:radial-gradient(circle at 15% 10%,rgba(111,231,255,.13),transparent 34%),radial-gradient(circle at 88% 90%,rgba(155,140,255,.15),transparent 38%),#070a14!important;color:var(--text)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(111,231,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(111,231,255,.06) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+.auth-box{background:linear-gradient(150deg,rgba(20,31,60,.94),rgba(8,13,28,.96))!important;border:1px solid var(--line2)!important;box-shadow:0 32px 90px rgba(0,0,0,.58),0 0 50px rgba(111,231,255,.08)!important;border-radius:24px!important}
+.brand-ic{border-color:var(--gold)!important;box-shadow:0 0 28px rgba(111,231,255,.28)!important}
+.brand-title,.tab-btn.active{color:var(--gold2)!important}.brand-sub{color:var(--gold)!important;letter-spacing:2.2px!important}
+.tabs{background:rgba(4,8,20,.72)!important;border-color:var(--line)!important}.tab-btn.active{background:linear-gradient(135deg,rgba(111,231,255,.2),rgba(155,140,255,.18))!important;border-color:var(--line2)!important}
+.field label{color:var(--dim)!important}.input-wrap input{background:rgba(4,8,20,.8)!important;border-color:var(--line)!important;color:var(--text)!important}.input-wrap input:focus{border-color:var(--gold)!important;box-shadow:0 0 0 3px rgba(111,231,255,.12)!important}.prefix{color:var(--gold)!important}
+.submit-btn{background:linear-gradient(110deg,var(--gold),var(--amber))!important;color:#07101d!important;box-shadow:0 10px 26px rgba(111,231,255,.18)!important}.submit-btn:hover{box-shadow:0 14px 30px rgba(111,231,255,.3)!important}
+.tg-section{border-top-color:var(--line)!important}.tg-btn{background:linear-gradient(110deg,rgba(111,231,255,.18),rgba(155,140,255,.2))!important;border-color:var(--line2)!important;color:var(--gold2)!important}.device-note,.foot-links{color:var(--muted)!important}.foot-links a{color:var(--gold)!important}
+
 </style>
 </head>
 <body>
@@ -231,10 +245,10 @@ button,a{touch-action:manipulation}
 
 <div class="auth-box">
   <div class="brand">
-    <div class="brand-ic"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="REX SHADMAN"></div>
+    <div class="brand-ic"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="MGS GLORY"></div>
     <div>
-      <div class="brand-title">REX SHADMAN</div>
-      <div class="brand-sub">Royal Guild &amp; Bot Hub</div>
+      <div class="brand-title">MGS GLORY</div>
+      <div class="brand-sub">POWERED BY MUHITH &middot; GLORY CONTROL</div>
     </div>
   </div>
 
@@ -302,7 +316,7 @@ button,a{touch-action:manipulation}
   </div>
 
   <div class="foot-links">
-    <span>REX SHADMAN Engine</span>
+    <span>MGS GLORY Engine</span>
     <a href="/">Live Indexer</a>
   </div>
 </div>

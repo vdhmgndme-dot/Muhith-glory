@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080604">
-<title>REX SHADMAN • Live Indexer &amp; Control Center</title>
+<title>MGS GLORY • Live Indexer &amp; Control Center</title>
 <link rel="icon" href="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -265,6 +265,21 @@ button,a{touch-action:manipulation}
   }
 }
 
+
+
+/* MGS GLORY visual system — presentation only; indexer handlers remain unchanged */
+:root{--bg:#070a14;--panel:rgba(13,21,42,.82);--line:rgba(122,146,201,.22);--line2:rgba(111,231,255,.42);--gold:#6fe7ff;--gold2:#d9faff;--amber:#9b8cff;--green:#71f0d0;--text:#eef6ff;--dim:#a9bad6;--muted:#7083a8}
+html,body{background:radial-gradient(circle at 8% 0%,rgba(111,231,255,.13),transparent 32%),radial-gradient(circle at 92% 75%,rgba(155,140,255,.15),transparent 38%),#070a14!important;color:var(--text)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(111,231,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(111,231,255,.06) 1px,transparent 1px);background-size:42px 42px;z-index:-1}
+.top{background:rgba(8,14,30,.82)!important;border-color:var(--line2)!important;box-shadow:0 18px 45px rgba(0,0,0,.35),0 0 35px rgba(111,231,255,.06)!important;backdrop-filter:blur(18px)}
+.logo{border-color:var(--gold)!important;box-shadow:0 0 24px rgba(111,231,255,.25)!important}.brand-row h1{color:var(--gold2)!important}.brand-row h1 span{color:var(--gold)!important}.live-pill{border-color:rgba(113,240,208,.45)!important;background:rgba(113,240,208,.1)!important;color:var(--green)!important}
+.btn{background:rgba(17,29,56,.78)!important;border-color:var(--line)!important;color:var(--dim)!important}.btn:hover{border-color:var(--gold)!important;color:var(--gold2)!important;background:rgba(111,231,255,.12)!important}.btn.primary{background:linear-gradient(110deg,var(--gold),var(--amber))!important;border-color:transparent!important;color:#07101d!important}
+.stat,.panel,.account,.guild-analytics{background:linear-gradient(145deg,rgba(17,29,56,.86),rgba(8,14,30,.92))!important;border-color:var(--line)!important;box-shadow:0 18px 42px rgba(0,0,0,.24)!important}.stat:hover,.panel:hover{border-color:var(--line2)!important;transform:translateY(-2px)}
+.stat .value,.value.gold,.gi-glory-val{color:var(--gold)!important}.value.green{color:var(--green)!important}.value.cyan{color:#8bd8ff!important}.label,.hint,.gi-meta,.acc-sub{color:var(--muted)!important}.panel-head,.filters{border-color:var(--line)!important}.ftab.active{background:rgba(111,231,255,.13)!important;color:var(--gold2)!important;border-color:var(--line2)!important}
+.search,.field input{background:rgba(4,8,20,.72)!important;border-color:var(--line)!important;color:var(--text)!important}.search:focus,.field input:focus{border-color:var(--gold)!important;box-shadow:0 0 0 3px rgba(111,231,255,.1)!important}
+.account,.gi-card,.log{background:rgba(6,12,27,.72)!important;border-color:var(--line)!important}.account:hover,.gi-card:hover{border-color:var(--line2)!important}.acc-name,.gi-name{color:var(--gold2)!important}.acc-id,.gi-id{color:var(--muted)!important}.small{border-color:var(--line)!important;background:rgba(17,29,56,.78)!important;color:var(--dim)!important}.small:hover{border-color:var(--gold)!important;color:var(--gold2)!important}.small.danger{color:#ff9eaa!important;border-color:rgba(255,120,140,.35)!important}
+.dialog{background:linear-gradient(145deg,#111e3a,#080e21)!important;border-color:var(--line2)!important}.overlay{background:rgba(2,5,14,.76)!important;backdrop-filter:blur(8px)}
+
 </style>
 </head>
 <body>
@@ -272,14 +287,14 @@ button,a{touch-action:manipulation}
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <div class="logo"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="REX SHADMAN"></div>
+      <div class="logo"><img src="https://i.postimg.cc/KzJq5JMr/channels4-profile.jpg" alt="MGS GLORY"></div>
       <div>
-        <div class="brand-row"><h1>REX SHADMAN <span>GLORY INDEXER</span></h1><span class="live-pill"><i></i>LIVE</span></div>
-        <p>Live clan telemetry, weekly glory growth chart &amp; bot match indexer</p>
+        <div class="brand-row"><h1>MGS GLORY <span>POWERED BY MUHITH</span></h1><span class="live-pill"><i></i>LIVE</span></div>
+        <p>Live clan telemetry, weekly glory growth chart &amp; bot match indexer &middot; Powered by Muhith</p>
       </div>
     </div>
     <div class="actions">
-      <a class="btn" href="/dashboard"><i class="fa-solid fa-crown"></i>Royal Panel</a>
+      <a class="btn" href="/dashboard"><i class="fa-solid fa-crown"></i>Control Dashboard</a>
       <button class="btn" id="pause-all"><i class="fa-solid fa-pause"></i>Pause all</button>
       <button class="btn" id="refresh"><i class="fa-solid fa-rotate"></i><span id="refresh-label">Refresh</span></button>
       <button class="btn primary" id="add-account"><i class="fa-solid fa-plus"></i>Add account</button>
@@ -405,7 +420,7 @@ function renderGuildIndexer(){
 
   $("g-count-lbl").textContent = `${byClan.size} Guild${byClan.size===1?"":"s"}`;
   if(byClan.size === 0){
-    patchHtml($("guild-indexer-list"), `<div class="empty">No guild connected yet — launch one from Royal Panel.</div>`);
+    patchHtml($("guild-indexer-list"), `<div class="empty">No guild connected yet — launch one from Control Dashboard.</div>`);
     renderWeeklyChart(null, 0, 0);
     return;
   }
@@ -431,7 +446,7 @@ function renderGuildIndexer(){
     <div class="gi-card">
       <div class="gi-top">
         <div class="gi-left">
-          <div class="gi-av"><img src="${LOGO_SRC}" alt="REX"><span>LV.${lv}</span></div>
+          <div class="gi-av"><img src="${LOGO_SRC}" alt="MGS"><span>LV.${lv}</span></div>
           <div><div class="gi-name">${esc(name)}</div><div class="gi-id">Guild ID: ${esc(cid)}</div><div class="gi-meta">${esc(region)} · ${teams.length} Squads</div></div>
         </div>
         <div class="gi-right">
